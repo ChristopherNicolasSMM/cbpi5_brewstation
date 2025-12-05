@@ -1,0 +1,3 @@
+include cbpi5_brewstation/config.yaml
+recursive-include cbpi5_brewstation/static *
+
